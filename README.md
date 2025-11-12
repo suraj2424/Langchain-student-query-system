@@ -64,7 +64,11 @@ admin-panel/
 
 ### Prerequisites
 - Python 3.8 or higher
-- Google Gemini API key (FREE) - [Get it here](https://aistudio.google.com/app/apikey) | OpenAPI API key (Paid) - [Get it here](https://platform.openai.com/api-keys)
+- **AI Provider** (choose one):
+  - 🎉 **Google Gemini 2.5 Flash** (FREE - Recommended & Tested) - [Get free key](https://aistudio.google.com/app/apikey)
+  - 💰 OpenAI GPT-3.5 (Paid - Supported but not tested) - [Get key](https://platform.openai.com/api-keys)
+
+> **⚠️ Important**: This project was developed and tested exclusively with **Google Gemini 2.5 Flash** due to lack of OpenAI credits. While OpenAI support is implemented, it has not been tested and results may vary or fail. **We strongly recommend using Gemini 2.5 Flash** for reliable, tested performance.
 
 ### Installation
 
@@ -75,7 +79,13 @@ admin-panel/
 pip install -r requirements.txt
 ```
 
-3. **Get your API key**
+3. **Create and activate a virtual environment** (optional but recommended):
+```bash
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+```
+
+4. **Get your API key**
 
    **Free API Key (Google AI Studio)**
    - Visit: [https://aistudio.google.com/app/apikey](https://aistudio.google.com/app/apikey)
@@ -90,12 +100,12 @@ pip install -r requirements.txt
    - Copy the key (starts with `sk-...`)
 
 
-4. **Run the application**:
+5. **Run the application**:
 ```bash
 streamlit run app.py
 ```
 
-5. **Use the app**:
+6. **Use the app**:
    - Select "LLM Provider (Gemini | OpenAI)" in sidebar
    - Paste your API key
    - Select an admin
@@ -170,6 +180,8 @@ Tests verify:
 - **LangChain**: AI agent framework for query processing
 - **Google Gemini 2.5 Flash**: Natural language understanding (FREE)
 - **Streamlit**: Web interface
+
+> **⚠️ Note on OpenAI Support**: While the system supports OpenAI GPT-3.5 as an alternative provider, all testing and development was done using Google Gemini 2.5 Flash (FREE) due to lack of OpenAI credits. OpenAI integration is implemented and should work, but results may vary and have not been extensively tested. We recommend using Gemini 2.5 Flash for reliable, tested performance.
 
 ## 💡 Design Decisions
 
