@@ -1,0 +1,34 @@
+[
+  {
+    "admin_id": "A001",
+    "admin_name": "Mr. Rajesh Kumar",
+    "role": "grade_admin",
+    "grade": 8,
+    "class": null,
+    "region": "North"
+  },
+  {
+    "admin_id": "A002",
+    "admin_name": "Ms. Sneha Iyer",
+    "role": "class_admin",
+    "grade": 8,
+    "class": "A",
+    "region": "North"
+  },
+  {
+    "admin_id": "A003",
+    "admin_name": "Dr. Amit Patel",
+    "role": "region_admin",
+    "grade": null,
+    "class": null,
+    "region": "North"
+  },
+  {
+    "admin_id": "A004",
+    "admin_name": "Ms. Priya Nair",
+    "role": "grade_admin",
+    "grade": 9,
+    "class": null,
+    "region": "South"
+  }
+]
